@@ -1,0 +1,32 @@
+{
+    "name": "kilyakus/vyiiw-package-translate",
+    "description": "Переводы полей моделей для Yii2: виджет с вкладками языков, поведение и таблица `translatetext`",
+    "type": "yii2-extension",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Kilyakus",
+            "email": "aleksandr.kilyakov@gmail.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4",
+        "yiisoft/yii2": "~2.0.55",
+        "yiisoft/yii2-bootstrap5": "~2.0.51",
+        "kilyakus/vyiiw": "dev-master"
+    },
+    "autoload": {
+        "psr-4": {
+            "yii\\vyiiw\\package\\translate\\": "src",
+            "yii\\vyiiw\\package\\translate\\migrations\\": "src/migrations"
+        }
+    },
+    "extra": {
+        "branch-alias": {
+            "dev-master": "1.0.x-dev"
+        }
+    },
+    "suggest": {
+        "ezyang/htmlpurifier": "Очистка HTML в поле description (для проверки ввода в translate/translate)"
+    }
+}
